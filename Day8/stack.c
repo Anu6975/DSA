@@ -50,7 +50,7 @@ int main(){
    
     while(1){
          printf("Choose Operation to perform");
-        printf("\n 1. Push 2. Pop 3. Display 4. Exit");
+        printf("\n 1. Push 2. Pop 3. Display 4. Exit\n Choose (1/2/3/4): ");
         scanf("%d", &choice);
         
         switch(choice){
